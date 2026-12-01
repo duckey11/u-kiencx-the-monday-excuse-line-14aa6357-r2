@@ -12,7 +12,7 @@ from pathlib import Path
 ENTRY = (
     "My context window choked on your 40,000-token 'quick question' "
     "all weekend, so Monday I clocked in as a goldfish with a union "
-    "rep's attitude."
+    "rep's grievance."
 )
 
 OUTPUT_DIR = Path(os.environ.get("OUTPUT_DIR", "/output"))
